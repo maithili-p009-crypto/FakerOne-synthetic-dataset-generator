@@ -1,0 +1,8 @@
+Column,Unique_Values,Most_Common,Frequency
+customer_id,1000,CUST0001,1
+name,999,Watika Madan,2
+gender,2,Male,514
+occupation,7,Engineer,156
+city,303,Hubli–Dharwad,9
+email,999,cdesai@example.com,2
+transaction_type,4,Net Banking,260

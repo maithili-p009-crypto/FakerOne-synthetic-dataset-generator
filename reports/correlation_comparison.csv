@@ -1,0 +1,5 @@
+Dataset,Pearson Correlation,Absolute Difference from Reference
+PaySim Reference,0.1232,0.0
+Original Synthetic,0.0183,0.1049
+Independent Matching,-0.0224,0.1456
+Joint Matching,0.095,0.0282

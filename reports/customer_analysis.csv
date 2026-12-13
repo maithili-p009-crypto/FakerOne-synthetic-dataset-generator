@@ -1,0 +1,9 @@
+Metric,Value
+total_customers,1000.0
+average_age,41.53
+average_transaction,25007.88
+median_transaction,25186.06
+highest_transaction,49998.19
+lowest_transaction,127.81
+total_transaction_amount,25007884.84
+average_account_balance,101363.34

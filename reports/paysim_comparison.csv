@@ -1,0 +1,3 @@
+Reference_Column,Synthetic_Column,KS_Statistic,P_Value,Interpretation
+amount,transaction_amount,0.341,0.0,Distribution difference detected
+oldbalanceOrg,account_balance,0.4247,0.0,Distribution difference detected

@@ -1,0 +1,3 @@
+Dataset,Completeness,Uniqueness,Validity,Distribution Similarity,Overall Score
+Original Synthetic Data,100.0,100.0,100.0,61.72,90.43
+Distribution Matched Data,100.0,100.0,100.0,92.88,98.22
